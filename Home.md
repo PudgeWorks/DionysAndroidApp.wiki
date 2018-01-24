@@ -9,3 +9,5 @@
 ![](https://github.com/PudgeWorks/DionysDocumentation/blob/master/ui%202.png)
 
 # Database structure
+
+![db](https://github.com/PudgeWorks/DionysDocumentation/blob/master/tietokantakaavio.png)
