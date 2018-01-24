@@ -1,5 +1,5 @@
 # Architecture
 
-![Architecture](https://www.lucidchart.com/publicSegments/view/7925a4dc-81af-494a-b7c6-14e1daf75478/image.png)
+![architecture](https://www.lucidchart.com/publicSegments/view/b7413b41-05a7-43ee-8779-a6859386a62f/image.png)
 
 # User Interface
