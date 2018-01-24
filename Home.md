@@ -1,3 +1,7 @@
+# Summary
+
+The function of this app is to be able to browse your local venues such as restaurants, bars, pubs, cafes etc. and by clicking on them the user can see all the dionys-users present in that location. User can further examine the other users profiles and create their own. Further more, the user can message any user in the same physical location (registered venue recognized by the app) and message any other dionys-user present. App usage is reliant on GPS tracking, and will update the users location in intervals. 
+
 # User Stories
 
 ## MVP
