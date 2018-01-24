@@ -37,3 +37,21 @@ Arrows leaving the circle indicates swipe direction. Arrow to the left means fin
 Check [here](https://raw.githubusercontent.com/PudgeWorks/DionysDocumentation/master/luokkakaavio.jpg) for larger version.
 
 ![cd](https://github.com/PudgeWorks/DionysDocumentation/blob/master/luokkakaavio.jpg)
+
+# Knowledge areas involved
+
+* Activities
+* Fragments
+* Gestures
+* Views (+ holders, managers, adapters)
+* Async-threading
+* SQLite connection and CRUD
+* HTTP Request
+* JSON-parsing
+* Object-parsing
+* Interfacing
+* Bundling
+* Dispatching
+* Parceling
+* Access Rights
+* GPS usage
