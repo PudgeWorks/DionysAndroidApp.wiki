@@ -22,7 +22,7 @@ The function of this app is to be able to browse your local venues such as resta
 
 # Architecture
 
-![architecture](https://www.lucidchart.com/publicSegments/view/b7413b41-05a7-43ee-8779-a6859386a62f/image.png)
+![architecture](https://www.lucidchart.com/publicSegments/view/0f24eebe-8785-4c41-b569-aebb685333b1/image.png)
 
 # User Interface
 
