@@ -14,3 +14,4 @@
 
 # Class diagram
 
+![cd](https://github.com/PudgeWorks/DionysDocumentation/blob/master/luokkakaavio.jpg)
