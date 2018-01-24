@@ -11,3 +11,6 @@
 # Database structure
 
 ![db](https://github.com/PudgeWorks/DionysDocumentation/blob/master/tietokantakaavio.png)
+
+# Class diagram
+
