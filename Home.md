@@ -22,6 +22,8 @@
 
 # User Interface
 
+Arrows leaving the circle indicates swipe direction. Arrow to the left means finger movement to the left that then swipes the current view to the left, moving screen right to the new view. Arrow towards the center of the circle means tap.
+
 ![](https://github.com/PudgeWorks/DionysDocumentation/blob/master/ui%201.png)
 
 ![](https://github.com/PudgeWorks/DionysDocumentation/blob/master/ui%202.png)
