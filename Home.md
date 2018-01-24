@@ -12,6 +12,9 @@
 3. As a user I want to be able to edit my profile information, including a picture, display name, marital status, age and profile text. 
 4. As a user I want to be able to read and write messages to and from any user in the same venue location I am physically at so that I can talk to them.
 
+## Use Case Diagram
+
+![ucg](https://www.lucidchart.com/publicSegments/view/149aedcb-7cd4-4fc9-8043-c0ab09d538c0/image.png)
 
 # Architecture
 
