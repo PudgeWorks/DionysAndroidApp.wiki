@@ -4,3 +4,4 @@
 
 # User Interface
 
+![ui](https://github.com/PudgeWorks/DionysDocumentation/blob/master/System%20illustration.png)
